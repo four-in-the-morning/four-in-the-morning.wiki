@@ -1,3 +1,5 @@
+### 此页作废，新 API 见[这里](https://github.com/kexanie/four-in-the-morning/wiki)。
+
 仿照[这篇文档](https://github.com/argolab/jsbbs/wiki/jsbbs-api-v0.1)，尝试设计一套能用的 RESTful API.
 
 ## 目录
